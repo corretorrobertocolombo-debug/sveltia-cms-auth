@@ -1,3 +1,8 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+keep_vars = true
+
+[vars]
+GITHUB_CLIENT_ID = "Ov23liXgLmSiEIUNkBld"
+ALLOWED_DOMAINS = "colombocorretor.com.br, www.colombocorretor.com.br, colombocorretor.pages.dev, *.colombocorretor.pages.dev"
